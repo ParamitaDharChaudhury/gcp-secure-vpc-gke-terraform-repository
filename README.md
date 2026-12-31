@@ -1,6 +1,6 @@
-# Secure GCP VPC & Private GKE Infrastructure (Terraform)
-
 [![Terraform IaC CI](https://github.com/ParamitaDharChaudhury/gcp-secure-vpc-gke-terraform-repository/actions/workflows/terraform-ci.yml/badge.svg)](https://github.com/ParamitaDharChaudhury/gcp-secure-vpc-gke-terraform-repository/actions/workflows/terraform-ci.yml)
+
+# Secure GCP VPC & Private GKE Infrastructure (Terraform)
 
 ## Project Overview
 An Infrastructure-as-Code (IaC) solution built with **Terraform** that provisions a hardened Google Cloud networking and container foundation. It eliminates default networks, enforces private node isolation, restricts administrative access to Identity-Aware Proxy (IAP), and automates outbound internet routing via Cloud NAT.
